@@ -114,3 +114,5 @@ Overlapping intents (for example transfer timing versus pending transfer), a few
 benchmark labels, English-only single-intent queries, reduced confidence on heavily
 misspelled text, a hand-made intent-to-queue mapping, and 7 train/test overlapping queries
 inherited from the public benchmark. Details are in the report.
+
+**Live app:** https://queryroute.streamlit.app/
