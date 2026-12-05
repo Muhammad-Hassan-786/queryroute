@@ -1,0 +1,21 @@
+text,predicted,confidence,sent_to_triage
+What is the weather like in Lahore tomorrow?,card_delivery_estimate,0.2934,True
+Can you give me a recipe for chicken biryani?,card_not_working,0.1832,True
+Who won the cricket match last night?,failed_transfer,0.1956,True
+How do I fix a flat tire on my bicycle?,card_not_working,0.5767,False
+What is the capital of Australia?,exchange_rate,0.4871,False
+Recommend a good science fiction movie.,request_refund,0.2534,True
+How do I reset my Netflix password?,passcode_forgotten,0.9569,False
+What time does the post office close on Saturday?,card_delivery_estimate,0.5321,False
+Explain how photosynthesis works.,transfer_into_account,0.169,True
+Translate good morning into French.,edit_personal_details,0.2178,True
+"My laptop screen keeps flickering, what should I do?",compromised_card,0.265,True
+How many calories are in a banana?,receiving_money,0.3109,True
+Which planet is closest to the sun?,atm_support,0.2132,True
+Write me a poem about the sea.,edit_personal_details,0.2208,True
+How do I train for a marathon?,edit_personal_details,0.1421,True
+What is the best way to learn guitar?,lost_or_stolen_phone,0.1061,True
+Tell me a joke about programmers.,card_not_working,0.1561,True
+Where can I buy a second-hand car?,atm_support,0.2547,True
+How tall is Mount Everest?,top_up_limits,0.285,True
+What are the symptoms of the common cold?,exchange_rate,0.2936,True

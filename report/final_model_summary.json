@@ -1,0 +1,22 @@
+{
+  "model_name": "all-MiniLM-L6-v2 + LogisticRegression",
+  "embedding_model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "hyperparams": {
+    "C": 20.0,
+    "class_weight": "None"
+  },
+  "val_metrics": {
+    "accuracy": 0.9213,
+    "macro_f1": 0.9235,
+    "weighted_f1": 0.9215,
+    "macro_precision": 0.9292,
+    "macro_recall": 0.922
+  },
+  "test_metrics": {
+    "accuracy": 0.9162,
+    "macro_f1": 0.9162,
+    "weighted_f1": 0.9162,
+    "macro_precision": 0.9196,
+    "macro_recall": 0.9162
+  }
+}

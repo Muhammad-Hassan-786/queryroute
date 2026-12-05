@@ -1,0 +1,155 @@
+intent,difficulty,query
+Refund_not_showing_up,easy,My refund has not shown up in my account yet.
+Refund_not_showing_up,paraphrase,I sent back a jacket three weeks ago and still no sign of the money from the shop.
+activate_my_card,easy,How do I activate my new card?
+activate_my_card,paraphrase,The plastic just arrived in the post and I would like to start using it.
+age_limit,easy,What is the minimum age to open an account?
+age_limit,paraphrase,My 15 year old wants to sign up. Is that allowed?
+apple_pay_or_google_pay,easy,Can I use Apple Pay with your card?
+apple_pay_or_google_pay,paraphrase,Is it possible to pay with my phone wallet instead of the plastic card?
+atm_support,easy,Which ATMs can I use with this card?
+atm_support,paraphrase,Where can I find a cash machine that will accept my card?
+automatic_top_up,easy,How do I set up automatic top-ups?
+automatic_top_up,paraphrase,I want my balance to refill itself whenever it gets low.
+balance_not_updated_after_bank_transfer,easy,My balance did not update after a bank transfer.
+balance_not_updated_after_bank_transfer,paraphrase,My salary was wired to me from another bank on Monday but the app still shows the old amount.
+balance_not_updated_after_cheque_or_cash_deposit,easy,My cheque deposit is not showing in my balance.
+balance_not_updated_after_cheque_or_cash_deposit,paraphrase,I paid in cash at the counter this morning and my account still looks the same.
+beneficiary_not_allowed,easy,Why can't I send money to this beneficiary?
+beneficiary_not_allowed,paraphrase,The app will not let me add my landlord as a payee for a transfer.
+cancel_transfer,easy,I need to cancel a transfer I just made.
+cancel_transfer,paraphrase,I sent money to the wrong person by mistake and want to stop it going through.
+card_about_to_expire,easy,My card is about to expire. What should I do?
+card_about_to_expire,paraphrase,The expiry date on my card is next month and I will need a new one.
+card_acceptance,easy,Where is my card accepted?
+card_acceptance,paraphrase,Will shops in other countries take this card for payment?
+card_arrival,easy,Where is my card? It has not arrived.
+card_arrival,paraphrase,I have been waiting for my new card for ages and the tracking says nothing.
+card_delivery_estimate,easy,How long will it take to deliver my card?
+card_delivery_estimate,paraphrase,"If I order a card today, roughly when can I expect it at my door?"
+card_linking,easy,How do I link my existing card to the app?
+card_linking,paraphrase,I received my card but the app does not seem to know it is mine.
+card_not_working,easy,My card is not working.
+card_not_working,paraphrase,Nothing happens when I try to use my card anywhere.
+card_payment_fee_charged,easy,Why was I charged a fee on my card payment?
+card_payment_fee_charged,paraphrase,I bought a pair of shoes with my card and an additional charge appeared on top of the price.
+card_payment_not_recognised,easy,There is a card payment on my account that I do not recognise.
+card_payment_not_recognised,paraphrase,I see a purchase from a shop I have never heard of in my transaction list.
+card_payment_wrong_exchange_rate,easy,The exchange rate on my card payment is wrong.
+card_payment_wrong_exchange_rate,paraphrase,I paid for a hotel abroad and the conversion rate applied was far worse than the real one.
+card_swallowed,easy,The ATM swallowed my card.
+card_swallowed,paraphrase,The cash machine kept my card and the screen showed an error.
+cash_withdrawal_charge,easy,Why was I charged for withdrawing cash?
+cash_withdrawal_charge,paraphrase,I took money out at a cash machine and was hit with a fee I did not expect.
+cash_withdrawal_not_recognised,easy,I see a cash withdrawal I did not make.
+cash_withdrawal_not_recognised,paraphrase,There is an ATM withdrawal on my statement from a city I have never been to.
+change_pin,easy,How can I change my PIN?
+change_pin,paraphrase,I would like to pick a new four digit code for my card.
+compromised_card,easy,I think my card has been compromised.
+compromised_card,paraphrase,Someone got hold of my card details and has been spending my money online.
+contactless_not_working,easy,My contactless payment is not working.
+contactless_not_working,paraphrase,Tapping my card on the reader does nothing any more but chip and pin still works.
+country_support,easy,Which countries do you support?
+country_support,paraphrase,I live abroad. Can I still open an account from where I am?
+declined_card_payment,easy,My card payment was declined.
+declined_card_payment,paraphrase,The shop terminal rejected my card even though there is plenty of money in my account.
+declined_cash_withdrawal,easy,My cash withdrawal was declined.
+declined_cash_withdrawal,paraphrase,I tried to take money out of the ATM and it refused the request.
+declined_transfer,easy,My transfer was declined.
+declined_transfer,paraphrase,I tried to send money to my sister and the app said the payment was not accepted.
+direct_debit_payment_not_recognised,easy,There is a direct debit on my account that I do not recognise.
+direct_debit_payment_not_recognised,paraphrase,A company I have never signed up with has been taking monthly payments from my account.
+disposable_card_limits,easy,What are the limits on disposable cards?
+disposable_card_limits,paraphrase,Is there a maximum amount I can spend with a single-use virtual card?
+edit_personal_details,easy,How do I change my personal details?
+edit_personal_details,paraphrase,I moved house recently and need to update the address on my profile.
+exchange_charge,easy,What is the fee for exchanging currency?
+exchange_charge,paraphrase,Will I be charged anything when I convert pounds into euros in my account?
+exchange_rate,easy,What exchange rate do you use?
+exchange_rate,paraphrase,How do you work out the rate when I convert dollars to yen?
+exchange_via_app,easy,Can I exchange currencies in the app?
+exchange_via_app,paraphrase,Is there a way to swap my balance into another currency from my phone?
+extra_charge_on_statement,easy,There is an extra charge on my statement.
+extra_charge_on_statement,paraphrase,My monthly statement shows an amount that is higher than what I actually spent.
+failed_transfer,easy,My transfer failed.
+failed_transfer,paraphrase,I tried to send money yesterday and it came back saying the transaction did not complete.
+fiat_currency_support,easy,Which fiat currencies do you support?
+fiat_currency_support,paraphrase,Can I hold Japanese yen and Swiss francs in my account?
+get_disposable_virtual_card,easy,How do I get a disposable virtual card?
+get_disposable_virtual_card,paraphrase,I want a one-time card number for buying things online safely.
+get_physical_card,easy,How do I get a physical card?
+get_physical_card,paraphrase,I only have the app so far and would like an actual card to carry around.
+getting_spare_card,easy,Can I get a spare card?
+getting_spare_card,paraphrase,I would like a second card to keep at home in case I lose the first one.
+getting_virtual_card,easy,How do I get a virtual card?
+getting_virtual_card,paraphrase,Can I have a digital card that lives only in the app?
+lost_or_stolen_card,easy,I lost my card.
+lost_or_stolen_card,paraphrase,My bag was snatched on the street and my card was inside.
+lost_or_stolen_phone,easy,My phone was stolen.
+lost_or_stolen_phone,paraphrase,I left my mobile in a taxi and I am worried someone will get into my banking app.
+order_physical_card,easy,How do I order a card?
+order_physical_card,paraphrase,I would like to have a new bank card posted to my home.
+passcode_forgotten,easy,I forgot my passcode.
+passcode_forgotten,paraphrase,I cannot remember the code I use to open the app and I am locked out.
+pending_card_payment,easy,My card payment is still pending.
+pending_card_payment,paraphrase,A purchase I made two days ago still shows as in progress and has not gone through.
+pending_cash_withdrawal,easy,My cash withdrawal is still pending.
+pending_cash_withdrawal,paraphrase,I took money out of the machine but my account shows it as not yet completed.
+pending_top_up,easy,My top-up is still pending.
+pending_top_up,paraphrase,I added funds this morning and the app says it is being processed.
+pending_transfer,easy,My transfer is still pending.
+pending_transfer,paraphrase,The payment I sent has been stuck on processing since yesterday.
+pin_blocked,easy,My PIN is blocked.
+pin_blocked,paraphrase,I typed the wrong number too many times and now the card will not accept it.
+receiving_money,easy,How can I receive money?
+receiving_money,paraphrase,What do I need to give my friend so that they can send me some money?
+request_refund,easy,I would like to request a refund.
+request_refund,paraphrase,The seller charged me for something I never received and I want my money back.
+reverted_card_payment?,easy,My card payment was reverted.
+reverted_card_payment?,paraphrase,A payment I made at a shop went through and then got reversed by the merchant.
+supported_cards_and_currencies,easy,Which cards and currencies do you support?
+supported_cards_and_currencies,paraphrase,What kinds of cards can I add to my account and in which currencies?
+terminate_account,easy,I want to close my account.
+terminate_account,paraphrase,Please delete my profile and everything linked to it as I no longer use this bank.
+top_up_by_bank_transfer_charge,easy,Is there a fee for topping up by bank transfer?
+top_up_by_bank_transfer_charge,paraphrase,Will I pay anything if I add money to my account through a wire from my bank?
+top_up_by_card_charge,easy,Is there a fee for topping up by card?
+top_up_by_card_charge,paraphrase,Does it cost extra when I put money in using my debit card?
+top_up_by_cash_or_cheque,easy,Can I top up with cash or a cheque?
+top_up_by_cash_or_cheque,paraphrase,I only have a paper cheque. Is there a way to put that money in my account?
+top_up_failed,easy,My top-up failed.
+top_up_failed,paraphrase,I tried to add money to my account but the attempt was unsuccessful.
+top_up_limits,easy,What are the top-up limits?
+top_up_limits,paraphrase,What is the most I am allowed to add to my account in one go?
+top_up_reverted,easy,My top-up was reverted.
+top_up_reverted,paraphrase,The money I added to my account disappeared a few hours later and went back to my card.
+topping_up_by_card,easy,How do I top up with my card?
+topping_up_by_card,paraphrase,I want to put money in my account using my debit card. How does that work?
+transaction_charged_twice,easy,I was charged twice for one transaction.
+transaction_charged_twice,paraphrase,The same purchase appears two times on my statement for the exact same amount.
+transfer_fee_charged,easy,Why was I charged a fee on my transfer?
+transfer_fee_charged,paraphrase,I sent money to a friend and the amount that left my account was more than I typed in.
+transfer_into_account,easy,How do I transfer money into my account?
+transfer_into_account,paraphrase,I want to move savings from my other bank into this one. What are the steps?
+transfer_not_received_by_recipient,easy,My transfer was not received by the recipient.
+transfer_not_received_by_recipient,paraphrase,I paid my tenant last week and they say nothing has shown up on their side.
+transfer_timing,easy,How long does a transfer take?
+transfer_timing,paraphrase,"If I send money abroad today, when will it reach the other person?"
+unable_to_verify_identity,easy,I am unable to verify my identity.
+unable_to_verify_identity,paraphrase,I keep uploading my ID photo but it never gets approved.
+verify_my_identity,easy,How do I verify my identity?
+verify_my_identity,paraphrase,What documents do I need to show so that my account is fully confirmed?
+verify_source_of_funds,easy,How do I verify the source of my funds?
+verify_source_of_funds,paraphrase,You asked me to prove where the money in my account came from. What should I send?
+verify_top_up,easy,How do I verify my top-up?
+verify_top_up,paraphrase,The app asked me to confirm the money I added but I do not know how to do that.
+virtual_card_not_working,easy,My virtual card is not working.
+virtual_card_not_working,paraphrase,The digital card number from the app keeps getting rejected on websites.
+visa_or_mastercard,easy,Is my card Visa or Mastercard?
+visa_or_mastercard,paraphrase,Which payment network do the cards you issue belong to?
+why_verify_identity,easy,Why do I need to verify my identity?
+why_verify_identity,paraphrase,What is the reason you need my passport details before I can use the account?
+wrong_amount_of_cash_received,easy,The ATM gave me the wrong amount of cash.
+wrong_amount_of_cash_received,paraphrase,I asked the machine for 200 but only 100 came out and my account was charged for all of it.
+wrong_exchange_rate_for_cash_withdrawal,easy,The exchange rate for my cash withdrawal is wrong.
+wrong_exchange_rate_for_cash_withdrawal,paraphrase,I withdrew cash abroad and the conversion used on my account looks far off from the real rate.

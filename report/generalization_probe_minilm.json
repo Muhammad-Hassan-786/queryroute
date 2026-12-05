@@ -1,0 +1,63 @@
+{
+  "model": "all-MiniLM-L6-v2 + LogisticRegression",
+  "verdict": "NO UNDERFITTING OR OVERFITTING SIGNALS (generalises as expected)",
+  "sets": [
+    {
+      "set": "train_sample",
+      "n": 154,
+      "accuracy": 0.9481,
+      "queue_accuracy": 0.9935,
+      "mean_confidence": 0.8744
+    },
+    {
+      "set": "val_sample",
+      "n": 154,
+      "accuracy": 0.9286,
+      "queue_accuracy": 0.9675,
+      "mean_confidence": 0.8784
+    },
+    {
+      "set": "fresh_easy",
+      "n": 57,
+      "accuracy": 1.0,
+      "queue_accuracy": 1.0,
+      "mean_confidence": 0.9504
+    },
+    {
+      "set": "fresh_para",
+      "n": 77,
+      "accuracy": 0.7013,
+      "queue_accuracy": 0.9091,
+      "mean_confidence": 0.6623
+    },
+    {
+      "set": "typo",
+      "n": 154,
+      "accuracy": 0.7727,
+      "queue_accuracy": 0.8831,
+      "mean_confidence": 0.7568
+    },
+    {
+      "set": "caps",
+      "n": 154,
+      "accuracy": 0.9221,
+      "queue_accuracy": 0.9545,
+      "mean_confidence": 0.8777
+    },
+    {
+      "set": "filler",
+      "n": 154,
+      "accuracy": 0.9156,
+      "queue_accuracy": 0.961,
+      "mean_confidence": 0.8517
+    },
+    {
+      "set": "dropout",
+      "n": 154,
+      "accuracy": 0.7987,
+      "queue_accuracy": 0.9286,
+      "mean_confidence": 0.7745
+    }
+  ],
+  "ood_triage_rate": 0.8
+}

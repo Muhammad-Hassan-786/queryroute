@@ -1,0 +1,63 @@
+{
+  "model": "TF-IDF (1-2g) + LogisticRegression (baseline)",
+  "verdict": "OVERFITTING signals present",
+  "sets": [
+    {
+      "set": "train_sample",
+      "n": 154,
+      "accuracy": 1.0,
+      "queue_accuracy": 1.0,
+      "mean_confidence": 0.8333
+    },
+    {
+      "set": "val_sample",
+      "n": 154,
+      "accuracy": 0.9091,
+      "queue_accuracy": 0.9675,
+      "mean_confidence": 0.7313
+    },
+    {
+      "set": "fresh_easy",
+      "n": 57,
+      "accuracy": 1.0,
+      "queue_accuracy": 1.0,
+      "mean_confidence": 0.9192
+    },
+    {
+      "set": "fresh_para",
+      "n": 77,
+      "accuracy": 0.4935,
+      "queue_accuracy": 0.7662,
+      "mean_confidence": 0.3195
+    },
+    {
+      "set": "typo",
+      "n": 154,
+      "accuracy": 0.7922,
+      "queue_accuracy": 0.9091,
+      "mean_confidence": 0.609
+    },
+    {
+      "set": "caps",
+      "n": 154,
+      "accuracy": 0.9026,
+      "queue_accuracy": 0.961,
+      "mean_confidence": 0.7076
+    },
+    {
+      "set": "filler",
+      "n": 154,
+      "accuracy": 0.8831,
+      "queue_accuracy": 0.9545,
+      "mean_confidence": 0.5868
+    },
+    {
+      "set": "dropout",
+      "n": 154,
+      "accuracy": 0.8117,
+      "queue_accuracy": 0.9351,
+      "mean_confidence": 0.6363
+    }
+  ],
+  "ood_triage_rate": 0.9
+}

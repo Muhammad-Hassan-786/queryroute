@@ -1,0 +1,9 @@
+{
+  "test_total": 3080,
+  "test_errors": 258,
+  "test_intent_accuracy": 0.9162,
+  "test_queue_accuracy": 0.9786,
+  "same_queue_errors": 192,
+  "cross_queue_errors": 66,
+  "corr_train_support_vs_f1": -0.2395
+}

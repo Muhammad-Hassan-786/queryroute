@@ -1,0 +1,55 @@
+{
+  "backend": "minilm",
+  "verdict": {
+    "label": "MILD OVERFITTING, acceptable",
+    "train_accuracy": 0.9539,
+    "val_accuracy": 0.9213,
+    "test_accuracy": 0.9162,
+    "train_val_gap": 0.0326,
+    "val_test_diff": 0.0051,
+    "deployed_C": 20.0,
+    "notes": [
+      "Train-validation gap is 3.3% (between 3% and 8%). Training data is fit almost perfectly while unseen data is a few points lower, which is common for a 77-class text task with ~110 examples per class. Not a failure, but worth reporting honestly.",
+      "Validation-to-test difference is +0.5%: the tuning did not overfit the validation split.",
+      "Learning curve: validation accuracy still rose +0.7% for the last 19% of data, so more training data would probably help (variance-limited).",
+      "Regularisation: C=5 reaches val 91.7% (within 0.5 pt of the best 92.2%) with a smaller gap of 2.5% (deployed C=20)."
+    ]
+  },
+  "splits": [
+    {
+      "split": "train",
+      "n": 8499,
+      "accuracy": 0.9539,
+      "macro_f1": 0.9545,
+      "mean_confidence": 0.8875,
+      "confidence_minus_accuracy": -0.0663
+    },
+    {
+      "split": "val",
+      "n": 1500,
+      "accuracy": 0.9213,
+      "macro_f1": 0.9235,
+      "mean_confidence": 0.875,
+      "confidence_minus_accuracy": -0.0463
+    },
+    {
+      "split": "test",
+      "n": 3080,
+      "accuracy": 0.9162,
+      "macro_f1": 0.9162,
+      "mean_confidence": 0.872,
+      "confidence_minus_accuracy": -0.0442
+    }
+  ],
+  "cross_validation": {
+    "fold_accuracies": [
+      0.9182,
+      0.9129,
+      0.9147,
+      0.9171,
+      0.9076
+    ],
+    "mean": 0.9141,
+    "std": 0.0037
+  }
+}
